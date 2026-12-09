@@ -1,0 +1,4 @@
+interface:
+  display_name: "WPS 快速交付"
+  short_description: "Word、表格、PPT 处理，重复报表规则和 WPS 原生验收"
+  default_prompt: "Use $wps-fast-delivery to create or verify this WPS document with the practical fast workflow."

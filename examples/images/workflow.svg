@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" role="img" aria-label="局部改稿的交付过程">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2563eb"/></marker></defs>
+<rect width="1440" height="420" fill="#f8fafc"/>
+<text x="40" y="64" font-family="sans-serif" font-size="36" font-weight="700" fill="#0f172a">局部改稿的交付过程</text>
+<rect x="40" y="120" width="248" height="160" rx="16" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+<text x="60" y="155" font-family="sans-serif" font-size="18" fill="#2563eb">01</text>
+<text x="60" y="198" font-family="sans-serif" font-size="25" font-weight="700" fill="#0f172a">保留原稿</text>
+<text x="60" y="232" font-family="sans-serif" font-size="18" fill="#475569">输出另存新文件</text>
+<path d="M291 200H311" stroke="#2563eb" stroke-width="3" marker-end="url(#a)"/>
+<rect x="316" y="120" width="248" height="160" rx="16" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+<text x="336" y="155" font-family="sans-serif" font-size="18" fill="#2563eb">02</text>
+<text x="336" y="198" font-family="sans-serif" font-size="25" font-weight="700" fill="#0f172a">本地编辑</text>
+<text x="336" y="232" font-family="sans-serif" font-size="18" fill="#475569">一次批量写入</text>
+<path d="M567 200H587" stroke="#2563eb" stroke-width="3" marker-end="url(#a)"/>
+<rect x="592" y="120" width="248" height="160" rx="16" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+<text x="612" y="155" font-family="sans-serif" font-size="18" fill="#2563eb">03</text>
+<text x="612" y="198" font-family="sans-serif" font-size="25" font-weight="700" fill="#0f172a">静态检查</text>
+<text x="612" y="232" font-family="sans-serif" font-size="18" fill="#475569">核对改动与结构</text>
+<path d="M843 200H863" stroke="#2563eb" stroke-width="3" marker-end="url(#a)"/>
+<rect x="868" y="120" width="248" height="160" rx="16" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+<text x="888" y="155" font-family="sans-serif" font-size="18" fill="#2563eb">04</text>
+<text x="888" y="198" font-family="sans-serif" font-size="25" font-weight="700" fill="#0f172a">WPS副本验收</text>
+<text x="888" y="232" font-family="sans-serif" font-size="18" fill="#475569">原生导出和看图</text>
+<path d="M1119 200H1139" stroke="#2563eb" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1144" y="120" width="248" height="160" rx="16" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1164" y="155" font-family="sans-serif" font-size="18" fill="#2563eb">05</text>
+<text x="1164" y="198" font-family="sans-serif" font-size="25" font-weight="700" fill="#0f172a">交付新文件</text>
+<text x="1164" y="232" font-family="sans-serif" font-size="18" fill="#475569">说明实际检查范围</text>
+<text x="40" y="380" font-family="sans-serif" font-size="20" fill="#64748b">方法演示，非客户部署证明</text>
+</svg>
